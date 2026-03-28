@@ -1,0 +1,141 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.75rem;
+    /* CCS Light Theme */
+    --background: 1 0 0;
+    --foreground: 0.13 0.04 253;
+    --card: 1 0 0;
+    --card-foreground: 0.13 0.04 253;
+    --popover: 1 0 0;
+    --popover-foreground: 0.13 0.04 253;
+    /* Yellow primary */
+    --primary: 0.78 0.165 77;
+    --primary-foreground: 0.1 0.03 253;
+    --secondary: 0.96 0.012 240;
+    --secondary-foreground: 0.13 0.04 253;
+    --muted: 0.96 0.012 240;
+    --muted-foreground: 0.45 0.025 250;
+    --accent: 0.78 0.165 77;
+    --accent-foreground: 0.1 0.03 253;
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.985 0 0;
+    --border: 0.9 0.015 240;
+    --input: 0.9 0.015 240;
+    --ring: 0.78 0.165 77;
+    --chart-1: 0.78 0.165 77;
+    --chart-2: 0.6 0.118 184;
+    --chart-3: 0.4 0.07 227;
+    --chart-4: 0.83 0.189 84;
+    --chart-5: 0.77 0.188 70;
+    --sidebar: 0.13 0.04 253;
+    --sidebar-foreground: 0.98 0 0;
+    --sidebar-primary: 0.78 0.165 77;
+    --sidebar-primary-foreground: 0.1 0 0;
+    --sidebar-accent: 0.18 0.04 253;
+    --sidebar-accent-foreground: 0.98 0 0;
+    --sidebar-border: 0.22 0.04 253;
+    --sidebar-ring: 0.78 0.165 77;
+  }
+
+  .dark {
+    --background: 0.13 0.04 253;
+    --foreground: 0.98 0 0;
+    --card: 0.17 0.04 253;
+    --card-foreground: 0.98 0 0;
+    --popover: 0.17 0.04 253;
+    --popover-foreground: 0.98 0 0;
+    --primary: 0.78 0.165 77;
+    --primary-foreground: 0.1 0 0;
+    --secondary: 0.2 0.04 253;
+    --secondary-foreground: 0.98 0 0;
+    --muted: 0.2 0.04 253;
+    --muted-foreground: 0.72 0.018 255;
+    --accent: 0.78 0.165 77;
+    --accent-foreground: 0.1 0 0;
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.985 0 0;
+    --border: 0.25 0.04 253;
+    --input: 0.25 0.04 253;
+    --ring: 0.78 0.165 77;
+    --sidebar: 0.13 0.04 253;
+    --sidebar-foreground: 0.98 0 0;
+    --sidebar-primary: 0.78 0.165 77;
+    --sidebar-primary-foreground: 0.1 0 0;
+    --sidebar-accent: 0.2 0.04 253;
+    --sidebar-accent-foreground: 0.98 0 0;
+    --sidebar-border: 0.25 0.04 253;
+    --sidebar-ring: 0.78 0.165 77;
+  }
+
+  * {
+    @apply border-border;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Poppins", sans-serif;
+  }
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: "Poppins", sans-serif;
+  }
+}
+
+@layer utilities {
+  .card-hover {
+    @apply transition-all duration-300;
+  }
+  .card-hover:hover {
+    transform: translateY(-4px);
+    @apply shadow-xl;
+  }
+  .text-gold {
+    color: #ffc107;
+  }
+  .bg-ccs-navy {
+    background-color: #0b1f3a;
+  }
+  .bg-ccs-yellow {
+    background-color: #ffc107;
+  }
+  .bg-ccs-lightblue {
+    background-color: #f4f8fc;
+  }
+  .text-ccs-navy {
+    color: #0b1f3a;
+  }
+  .text-ccs-yellow {
+    color: #ffc107;
+  }
+  .border-gold {
+    border-color: #ffc107;
+  }
+  .hover-border-gold:hover {
+    border-color: #ffc107;
+  }
+  /* Legacy aliases kept for compatibility */
+  .bg-dark-card {
+    background-color: #ffffff;
+  }
+  .bg-dark-deeper {
+    background-color: #0b1f3a;
+  }
+  .section-yellow {
+    background-color: #ffffff;
+  }
+  .bg-gold {
+    background-color: #ffc107;
+  }
+}
